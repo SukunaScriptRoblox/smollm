@@ -6,7 +6,7 @@ from llama_cpp import Llama
 app = Flask(__name__)
 
 # 1. FIXED: Correct direct link to the 4-bit quantized SmolLM model
-MODEL_URL = "https://huggingface.co"
+MODEL_URL = "https://huggingface.co/QuantFactory/SmolLM-360M-Instruct-GGUF"
 MODEL_PATH = "model.gguf"
 
 # Download model if it doesn't exist (Render filesystem is ephemeral)
